@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0d2b1f"/>
+<rect x="60" y="50" width="1080" height="575" rx="24" fill="#f7f1e3"/>
+<text x="100" y="130" font-family="Georgia,serif" font-size="52" fill="#0d2b1f">Cart and checkout</text>
+<path d="M100 165 Q 300 110 500 165" stroke="#2f7d4f" stroke-width="8" fill="none"/>
+<path d="M130 165 Q 300 125 470 165" stroke="#d94f7a" stroke-width="6" fill="none"/>
+<rect x="100" y="220" width="1000" height="90" rx="16" fill="#14532d"/>
+<text x="140" y="278" font-family="Arial,sans-serif" font-size="36" fill="#f7f1e3">Delivery / Pickup / Dine-in</text>
+<rect x="100" y="345" width="1000" height="90" rx="16" fill="#ffffff" stroke="#c9a86a" stroke-width="3"/>
+<text x="140" y="403" font-family="Arial,sans-serif" font-size="36" fill="#0d2b1f">Subtotal + GST + packing + delivery</text>
+<rect x="100" y="470" width="1000" height="90" rx="16" fill="#ffffff" stroke="#c9a86a" stroke-width="3"/>
+<text x="140" y="528" font-family="Arial,sans-serif" font-size="36" fill="#0d2b1f">Sample charges labelled</text>
+<text x="100" y="610" font-family="Arial,sans-serif" font-size="24" fill="#8a6d3b">Navmi Pure Veg - website demo - annotated view 3 of 5</text>
+</svg>
